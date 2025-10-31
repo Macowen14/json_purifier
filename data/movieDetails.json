@@ -1,0 +1,54 @@
+{
+	"movie": {
+		"id": 2,
+		"title": "The Dark Knight",
+		"description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+		"duration_minutes": 152,
+		"release_date": "2008-07-17T21:00:00.000Z",
+		"language": "en",
+		"poster_url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+		"backdrop_url": "https://image.tmdb.org/t/p/w1280/nMKdUUepRavHnceqySJvWSY9HXF.jpg",
+		"tagline": "Welcome to a world without rules.",
+		"vote_average": "9.0",
+		"vote_count": 32000,
+		"created_at": "2025-10-31T08:20:52.845Z",
+		"genres": [
+			{
+				"id": 1,
+				"name": "Action"
+			},
+			{
+				"id": 9,
+				"name": "Crime"
+			},
+			{
+				"id": 10,
+				"name": "Thriller"
+			}
+		],
+		"trailers": [
+			{
+				"id": 7,
+				"image_url": "https://img.youtube.com/vi/EXeTwQWrcwY/maxresdefault.jpg",
+				"video_url": "https://www.youtube.com/embed/EXeTwQWrcwY"
+			},
+			{
+				"id": 8,
+				"image_url": "https://img.youtube.com/vi/8jyrV0f4p5I/maxresdefault.jpg",
+				"video_url": "https://www.youtube.com/embed/8jyrV0f4p5I"
+			}
+		],
+		"casts": [
+			{
+				"id": 14,
+				"name": "Christian Bale",
+				"profile_path": "https://image.tmdb.org/t/p/w185/zGwKdUcU3y5tpTdkD5OcTa7a5kP.jpg"
+			},
+			{
+				"id": 15,
+				"name": "Heath Ledger",
+				"profile_path": "https://image.tmdb.org/t/p/w185/kCBqUVkZVl8y1H1xtSi2ZpG3N2D.jpg"
+			}
+		]
+	}
+}

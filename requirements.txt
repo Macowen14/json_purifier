@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+Pillow==10.2.0
+pandas==2.2.1
+tkintertable==1.3.2
+tkinter
